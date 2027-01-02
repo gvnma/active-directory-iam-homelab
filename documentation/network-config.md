@@ -1,6 +1,6 @@
-#Network Configuration
+# Network Configuration
 
-##Network Overview
+## Network Overview
 
 The lab environment uses a virtual network to connect the Windows Server, Windows workstation, Ubuntu Server, and Kali Linux virtual machines. 
 
