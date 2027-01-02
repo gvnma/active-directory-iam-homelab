@@ -2,7 +2,11 @@
 
 ## Overview
 
-This project consists of a virtualized Windows Active Directory environment integrated with a centralized Splunk SIEM server. The lab was designed to simulate a small enterprise network environment, allowing for hands-on experience with identity and access management, Windows administration, security monitoring, and attack detection. The infrastructure consists of multiple virtual machines, each serving a specific role within the environment.
+This project consists of a virtualized Windows Active Directory environment integrated with a centralized Splunk SIEM server. 
+
+The lab was designed to simulate a small enterprise network environment, allowing for hands-on experience with identity and access management, Windows administration, security monitoring, and attack detection. 
+
+The infrastructure consists of multiple virtual machines, each serving a specific role within the environment.
 
 [View Diagram Drawing](https://github.com/gvnma/active-directory-iam-homelab/blob/main/documentation/Active%20Directory%20Project.pdf)
 
